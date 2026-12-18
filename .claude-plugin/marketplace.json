@@ -1,0 +1,13 @@
+{
+  "name": "job-plugin",
+  "owner": {
+    "name": "job-plugin"
+  },
+  "plugins": [
+    {
+      "name": "job-plugin",
+      "source": "./",
+      "description": "직무별 잡코리아 공고를 카카오톡 나와의 채팅으로 보낸다."
+    }
+  ]
+}
